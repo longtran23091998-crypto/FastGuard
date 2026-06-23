@@ -1,0 +1,10 @@
+Đọc đoạn mã HTML và JavaScript sau. Phân tích các vấn đề về hiệu năng, trải nghiệm người dùng và logic nghiệp vụ. Giải thích nguyên nhân gây màn hình trắng và những trường hợp nhập liệu chưa được xử lý.
+
+Hãy chuyển đoạn JavaScript từ thẻ head sang file app.js và nhúng lại vào index.html bằng phương pháp phù hợp nhất.
+
+Trong JavaScript, prompt() có thể trả về những giá trị nào? Làm sao xử lý trường hợp người dùng bấm Cancel hoặc nhập toàn dấu cách?
+
+Giải thích hàm trim() trong JavaScript và tại sao nó được dùng khi kiểm tra dữ liệu nhập từ prompt hoặc form.
+
+confirm() trả về kiểu dữ liệu gì? Hãy giải thích ý nghĩa của true và false trong bài HeroQuest.
+
